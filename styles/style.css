@@ -41,6 +41,8 @@ body {
 
 .header__logo-image {
   display: block;
+  height: 105px;
+  object-fit: contain;
 }
 
 .address {
